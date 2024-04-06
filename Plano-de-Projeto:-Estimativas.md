@@ -171,7 +171,7 @@ PUC10 = 8 * 23 = 184
 
 
 ### 3. Cálculo do esforço, prazo e custo do projeto:
-Tamanho da equipe: 5 membros
+Tamanho da equipe: 2 membros
 
 Valor hora de trabalho: R$70,00
 
@@ -180,19 +180,19 @@ Jornada de trabalho diária: 8 horas
 Estimativa de 20 horas por PUC
 
 Esforço:
-Esforço total = (PUC1 + PUC2 + ... + PUC10) * 20 horas * 5 membros
+Esforço total = (PUC1 + PUC2 + ... + PUC10) * 20 horas * 2 membros
 
-Esforço total = (115 + 184 + 161 + 138 + 161 + 161 + 138 + 115 + 161 + 184) * 20 * 5
+Esforço total = (115 + 184 + 161 + 138 + 161 + 161 + 138 + 115 + 161 + 184) * 20 * 2
 
-Esforço total = 1502 * 20 * 5 = 150200 horas de trabalho
+Esforço total = 1518 * 20 * 2 = 60720 horas de trabalho
 
 Prazo:
 
-Prazo total = Esforço total / (5 * 8) horas (horas por dia de trabalho)
+Prazo total = Esforço total / (2 * 8) horas (horas por dia de trabalho)
 
-Prazo total = 150200 / (5 * 8) = 3755 dias de trabalho
+Prazo total = 60720 / (2 * 8) = 3795 dias de trabalho
 
 Custo:
 Custo total = Esforço total * R$70,00 (valor hora de trabalho)
 
-Custo total = 150200 * R$70,00 = R$10.514.000
+Custo total = 150200 * R$70,00 = R$4.250.400

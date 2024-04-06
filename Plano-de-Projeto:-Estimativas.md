@@ -7,7 +7,7 @@ Regras de Negócio: Avaliação de talento, análise estatística.
 
 Entidades: Jogadores, academias de futebol, ligas amadoras.
 
-Tipo de Manipulação: Leitura e análise de dados.
+Tipo de Manipulação: Entrada de dados - pesquisa e análise de informações
 
 **PNA estimado: 5**
 
@@ -43,7 +43,7 @@ Regras de Negócio: Avaliação de jogador, histórico de lesões.
 
 Entidades: Jogadores, mercado de transferências, histórico de lesões.
 
-Tipo de Manipulação: Leitura e análise de dados.
+Tipo de Manipulação: pesquisa e análise de informações
 
 **PNA estimado: 6**
 
@@ -115,7 +115,7 @@ Regras de Negócio: Planejamento estratégico com base em dados.
 
 Entidades: Jogadores, dados históricos, projeções.
 
-Tipo de Manipulação: Leitura e análise de dados.
+Tipo de Manipulação: análise de informações históricas e projeções.
 
 **PNA estimado: 8**
 

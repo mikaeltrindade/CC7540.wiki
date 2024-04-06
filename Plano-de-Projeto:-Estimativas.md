@@ -1,80 +1,120 @@
 ### 1. Estimativa dos PNAs (Pontos de História de Usuário) para cada caso de uso:
-Caso de Uso 1: Identificação de talentos
+_Caso de Uso 1: Identificação de talentos_
+
 Tipo de Interação: Entrada de dados (pesquisa e análise de informações).
+
 Regras de Negócio: Avaliação de talento, análise estatística.
+
 Entidades: Jogadores, academias de futebol, ligas amadoras.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 5**
 
-Caso de Uso 2: Análise de desempenho de jogadores
+_Caso de Uso 2: Análise de desempenho de jogadores_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Identificação de pontos fortes e fracos, estatísticas relevantes.
+
 Entidades: Jogadores, equipes, estatísticas de desempenho.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 8**
 
-Caso de Uso 3: Análise de adversários
+_Caso de Uso 3: Análise de adversários_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Identificação de pontos fracos do adversário.
+
 Entidades: Equipes adversárias, estatísticas de desempenho.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 7**
 
-Caso de Uso 4: Avaliação de contratações potenciais
+_Caso de Uso 4: Avaliação de contratações potenciais_
+
 Tipo de Interação: Entrada de dados (pesquisa e análise de informações).
+
 Regras de Negócio: Avaliação de jogador, histórico de lesões.
+
 Entidades: Jogadores, mercado de transferências, histórico de lesões.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 6**
 
-Caso de Uso 5: Acompanhamento de jogadores em desenvolvimento
+_Caso de Uso 5: Acompanhamento de jogadores em desenvolvimento_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Monitoramento do progresso dos jogadores.
+
 Entidades: Jogadores, equipes de desenvolvimento.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 7**
 
-Caso de Uso 6: Monitoramento de emprestados
+_Caso de Uso 6: Monitoramento de emprestados_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Avaliação do desempenho de jogadores emprestados.
+
 Entidades: Jogadores, clubes emprestados.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 7**
 
-Caso de Uso 7: Identificação de padrões táticos
+_Caso de Uso 7: Identificação de padrões táticos_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Identificação de padrões táticos.
+
 Entidades: Equipes, estratégias táticas.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 6**
 
-Caso de Uso 8: Identificação de lesões recorrentes
+_Caso de Uso 8: Identificação de lesões recorrentes_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Identificação de jogadores com histórico de lesões.
+
 Entidades: Jogadores, registros médicos.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 5**
 
-Caso de Uso 9: Avaliação de desempenho da equipe
+_Caso de Uso 9: Avaliação de desempenho da equipe_
+
 Tipo de Interação: Visualização e análise de estatísticas.
+
 Regras de Negócio: Avaliação do desempenho global da equipe.
+
 Entidades: Equipe, estatísticas de desempenho.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 7**
 
-Caso de Uso 10: Planejamento estratégico de longo prazo
+_Caso de Uso 10: Planejamento estratégico de longo prazo_
+
 Tipo de Interação: Entrada de dados (análise de informações históricas e projeções).
+
 Regras de Negócio: Planejamento estratégico com base em dados.
+
 Entidades: Jogadores, dados históricos, projeções.
+
 Tipo de Manipulação: Leitura e análise de dados.
 
 **PNA estimado: 8**
